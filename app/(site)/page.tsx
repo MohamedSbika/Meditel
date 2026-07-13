@@ -1,0 +1,19 @@
+import Hero from "@/components/site/Hero";
+import Services from "@/components/site/Services";
+import Realisations from "@/components/site/Realisations";
+import Methode from "@/components/site/Methode";
+import Confiance from "@/components/site/Confiance";
+import Contact from "@/components/site/Contact";
+
+export default function HomePage() {
+  return (
+    <>
+      <Hero />
+      <Services />
+      <Realisations />
+      <Methode />
+      <Confiance />
+      <Contact />
+    </>
+  );
+}

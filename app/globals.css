@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* MEDITEL — Industrial Precision palette */
+  --color-navy: #000e24;
+  --color-navy-800: #0a1f44;
+  --color-navy-700: #16305e;
+  --color-navy-100: #d6e3ff;
+  --color-accent: #db3404;
+  --color-accent-dark: #b02600;
+  --color-surface: #fcf9f8;
+  --color-surface-low: #f0eded;
+  --color-ink: #1b1c1c;
+  --color-ink-muted: #43474e;
+  --color-line: #dcd9d9;
+  --color-line-strong: #c4c6d0;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-plex), "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Dot-grid motif derived from the MEDITEL logo — used as a low-opacity
+   texture and as section separators, never as random decoration. */
+.dot-grid {
+  background-image: radial-gradient(
+    circle,
+    rgba(0, 14, 36, 0.14) 1.5px,
+    transparent 1.5px
+  );
+  background-size: 18px 18px;
+}
+
+.dot-grid-light {
+  background-image: radial-gradient(
+    circle,
+    rgba(252, 249, 248, 0.16) 1.5px,
+    transparent 1.5px
+  );
+  background-size: 18px 18px;
+}
+
+/* Duotone treatment (navy / grey) unifying site photos taken at
+   different dates without hiding the documentary content. */
+/* The element carrying .duotone must also be positioned (relative/absolute)
+   via utility classes so the ::after overlay can cover it. */
+.duotone {
+  overflow: hidden;
+}
+.duotone img {
+  filter: grayscale(1) contrast(1.05) brightness(0.96);
+}
+.duotone::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-navy-700);
+  mix-blend-mode: multiply;
+  opacity: 0.45;
+  pointer-events: none;
 }
