@@ -1,5 +1,5 @@
-import Image from "next/image";
 import SectionHeading from "./SectionHeading";
+import RealisationGallery from "./RealisationGallery";
 import { realisations } from "@/lib/realisations";
 
 export default function Realisations() {
@@ -20,29 +20,8 @@ export default function Realisations() {
               className="grid grid-cols-1 border border-line bg-white lg:grid-cols-2"
             >
               {/* Photos */}
-              <div
-                className={`grid grid-cols-2 gap-px bg-line ${i % 2 === 1 ? "lg:order-2" : ""}`}
-              >
-                <figure className="duotone relative col-span-2 aspect-[16/9]">
-                  <Image
-                    src={rea.images[0].src}
-                    alt={rea.images[0].alt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover"
-                  />
-                </figure>
-                {rea.images.slice(1).map((img) => (
-                  <figure key={img.src} className="duotone relative aspect-[4/3]">
-                    <Image
-                      src={img.src}
-                      alt={img.alt}
-                      fill
-                      sizes="(max-width: 1024px) 50vw, 25vw"
-                      className="object-cover"
-                    />
-                  </figure>
-                ))}
+              <div className={i % 2 === 1 ? "lg:order-2" : ""}>
+                <RealisationGallery images={rea.images} refCode={rea.ref} />
               </div>
 
               {/* Étude de cas */}

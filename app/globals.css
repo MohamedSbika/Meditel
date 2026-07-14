@@ -50,22 +50,3 @@ html {
   background-size: 18px 18px;
 }
 
-/* Duotone treatment (navy / grey) unifying site photos taken at
-   different dates without hiding the documentary content. */
-/* The element carrying .duotone must also be positioned (relative/absolute)
-   via utility classes so the ::after overlay can cover it. */
-.duotone {
-  overflow: hidden;
-}
-.duotone img {
-  filter: grayscale(1) contrast(1.05) brightness(0.96);
-}
-.duotone::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--color-navy-700);
-  mix-blend-mode: multiply;
-  opacity: 0.45;
-  pointer-events: none;
-}

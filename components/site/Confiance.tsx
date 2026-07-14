@@ -42,7 +42,7 @@ export default function Confiance() {
     <section id="expertise" className="scroll-mt-16 border-b border-line">
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:px-12 md:py-28">
         <SectionHeading
-          index="04"
+          index="05"
           label="Expertise"
           title="Référentiels appliqués, pas arguments commerciaux"
           description="Nos installations suivent les normes du métier et sont documentées pour durer au-delà de notre intervention."

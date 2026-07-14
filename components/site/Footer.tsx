@@ -19,9 +19,12 @@ export default function Footer() {
               />
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/60">
-              Installation électrique, câblage structuré, infrastructure
-              télécom et solutions IT pour les environnements tertiaires et
-              techniques.
+              Installation électrique, câblage cuivre et fibre optique,
+              vidéosurveillance IP, infrastructure télécom et développement
+              web & mobile pour les environnements tertiaires et techniques.
+            </p>
+            <p className="mt-4 font-mono text-[12px] font-medium tracking-[0.05em] text-white/55">
+              +216 21 523 523 · meditelsousse@gmail.com · Sousse, Tunisie
             </p>
           </div>
 

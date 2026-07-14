@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "MEDITEL — Installations électriques et infrastructures réseau",
   description:
-    "Installation électrique courant fort et courant faible, câblage structuré, baies de brassage, infrastructure télécom et développement de solutions IT. De l'étude à la mise en service.",
+    "Installation électrique, câblage cuivre et fibre optique, vidéosurveillance IP, infrastructure télécom et développement web & mobile à Sousse. De l'étude à la mise en service.",
 };
 
 export default function RootLayout({

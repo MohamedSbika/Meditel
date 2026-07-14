@@ -8,8 +8,11 @@ type Status = "idle" | "sending" | "success" | "error";
 const besoins = [
   { value: "installation-electrique", label: "Installation électrique" },
   { value: "cablage-reseau", label: "Câblage réseau / baie de brassage" },
+  { value: "fibre-optique", label: "Fibre optique" },
+  { value: "videosurveillance", label: "Vidéosurveillance / caméras IP" },
   { value: "infrastructure-telecom", label: "Infrastructure télécom" },
-  { value: "solutions-it", label: "Développement de solutions IT" },
+  { value: "dev-web-mobile", label: "Développement web / mobile" },
+  { value: "solutions-it", label: "Solutions IT sur mesure" },
   { value: "autre", label: "Autre demande" },
 ];
 

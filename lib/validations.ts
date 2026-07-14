@@ -8,7 +8,10 @@ export const contactSchema = z.object({
   besoin: z.enum([
     "installation-electrique",
     "cablage-reseau",
+    "fibre-optique",
+    "videosurveillance",
     "infrastructure-telecom",
+    "dev-web-mobile",
     "solutions-it",
     "autre",
   ]),

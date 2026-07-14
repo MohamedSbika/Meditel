@@ -50,7 +50,7 @@ export default function Hero() {
         <div className="mt-16 flex justify-end">
           <p className="border border-white/20 bg-navy/80 px-4 py-2.5 font-mono text-[11px] font-bold tracking-[0.08em] text-white/80">
             <span className="text-accent">STATUS:</span> SYSTEM_READY
-            <span className="ml-4 text-accent">LOC:</span> 36.8065° N, 10.1815° E
+            <span className="ml-4 text-accent">LOC:</span> 35.8256° N, 10.6412° E
           </p>
         </div>
       </div>
