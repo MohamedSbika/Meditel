@@ -2,42 +2,35 @@ import SectionHeading from "./SectionHeading";
 
 const services = [
   {
-    code: "SEC_01_POWER",
-    titre: "Installation électrique",
-    description:
-      "Distribution courant fort et courant faible : armoires et tableaux divisionnaires, chemins de câbles, colonnes techniques, éclairage tertiaire, prises repérées par circuit.",
-    points: ["Courant fort / courant faible", "Colonnes techniques modulaires", "Éclairage tertiaire"],
-  },
-  {
-    code: "SEC_02_DATA",
+    code: "SEC_01_DATA",
     titre: "Câblage cuivre & fibre optique",
     description:
       "Précâblage des plateaux en cuivre et en fibre optique, baies de brassage rangées et étiquetées, raccordement des panneaux, tests de continuité de chaque lien avant mise en service.",
     points: ["Baies de brassage", "Liens fibre optique", "Tests de liens"],
   },
   {
-    code: "SEC_03_TELCO",
+    code: "SEC_02_TELCO",
     titre: "Infrastructure télécom",
     description:
       "Adduction et distribution télécom des bâtiments : montées de câbles, locaux techniques, raccordement des équipements de communication d'entreprise.",
     points: ["Montées de câbles", "Locaux techniques", "Équipements de communication"],
   },
   {
-    code: "SEC_04_CCTV",
+    code: "SEC_03_CCTV",
     titre: "Vidéosurveillance — caméras IP",
     description:
       "Étude d'implantation, pose et raccordement de caméras IP intérieures et extérieures, enregistrement centralisé et consultation à distance sécurisée.",
     points: ["Caméras IP int. / ext.", "Enregistrement NVR", "Consultation à distance"],
   },
   {
-    code: "SEC_05_WEB",
+    code: "SEC_04_WEB",
     titre: "Développement web & mobile",
     description:
       "Conception et développement de sites web, d'applications mobiles et d'outils métier adaptés au fonctionnement réel de l'entreprise.",
     points: ["Sites & applications web", "Applications mobiles", "Outils métier"],
   },
   {
-    code: "SEC_06_IT",
+    code: "SEC_05_IT",
     titre: "Solutions IT sur mesure",
     description:
       "Intégration logicielle, automatisation des processus et accompagnement technique dans la durée, en continuité de l'infrastructure installée.",
@@ -52,8 +45,8 @@ export default function Services() {
         <SectionHeading
           index="01"
           label="Domaines d'intervention"
-          title="Six métiers, une seule chaîne de responsabilité"
-          description="De l'arrivée électrique du bâtiment jusqu'au poste de travail connecté et aux outils logiciels, MEDITEL couvre l'ensemble de la chaîne — sans sous-traiter les étapes critiques."
+          title="Cinq métiers, une seule chaîne de responsabilité"
+          description="Du câblage du bâtiment jusqu'au poste de travail connecté et aux outils logiciels, MEDITEL couvre l'ensemble de la chaîne — sans sous-traiter les étapes critiques."
         />
 
         <div className="grid grid-cols-1 gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">

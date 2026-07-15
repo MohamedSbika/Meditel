@@ -6,7 +6,6 @@ import { contactSchema } from "@/lib/validations";
 type Status = "idle" | "sending" | "success" | "error";
 
 const besoins = [
-  { value: "installation-electrique", label: "Installation électrique" },
   { value: "cablage-reseau", label: "Câblage réseau / baie de brassage" },
   { value: "fibre-optique", label: "Fibre optique" },
   { value: "videosurveillance", label: "Vidéosurveillance / caméras IP" },
@@ -109,7 +108,7 @@ export default function ContactForm() {
           <label htmlFor="besoin" className={labelClass}>
             Type de besoin *
           </label>
-          <select id="besoin" name="besoin" required className={inputClass} defaultValue="installation-electrique">
+          <select id="besoin" name="besoin" required className={inputClass} defaultValue="cablage-reseau">
             {besoins.map((b) => (
               <option key={b.value} value={b.value}>
                 {b.label}

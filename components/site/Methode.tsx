@@ -6,21 +6,21 @@ const etapes = [
     code: "ÉTUDE",
     titre: "Étude technique",
     description:
-      "Relevés sur site, dimensionnement des circuits, plans d'implantation et chiffrage détaillé avant toute intervention.",
+      "Relevés sur site, plans d'implantation et chiffrage détaillé avant toute intervention.",
   },
   {
     numero: "02",
     code: "CÂBLAGE",
     titre: "Installation physique",
     description:
-      "Chemins de câbles, goulottage, tirage et raccordement. Repérage systématique de chaque circuit et de chaque lien.",
+      "Chemins de câbles, goulottage, tirage et raccordement. Repérage systématique de chaque lien.",
   },
   {
     numero: "03",
     code: "TESTS",
     titre: "Tests & mise en service",
     description:
-      "Vérification de continuité, contrôle des protections, essais en charge. Rien n'est livré sans avoir été testé.",
+      "Vérification de continuité, tests des liens cuivre et fibre, recette. Rien n'est livré sans avoir été testé.",
   },
   {
     numero: "04",

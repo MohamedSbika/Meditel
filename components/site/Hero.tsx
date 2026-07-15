@@ -22,13 +22,13 @@ export default function Hero() {
             Infrastructure Solutions
           </p>
           <h1 className="text-4xl leading-tight font-semibold tracking-tight text-white md:text-5xl md:leading-[1.15]">
-            Installations électriques et infrastructures réseau, de
-            l&apos;étude à la mise en service.
+            Infrastructures réseau et solutions IT, de l&apos;étude à la
+            mise en service.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-white/80">
-            MEDITEL réalise la distribution courant fort et courant faible,
-            le câblage structuré et les baies de brassage de vos locaux —
-            avec repérage des circuits, tests de continuité et dossier
+            MEDITEL réalise le câblage structuré cuivre et fibre optique,
+            les baies de brassage et la vidéosurveillance IP de vos locaux —
+            avec repérage des liens, tests de continuité et dossier
             technique remis en fin de chantier.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">

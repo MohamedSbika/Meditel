@@ -11,14 +11,14 @@ export type Realisation = {
 export const realisations: Realisation[] = [
   {
     ref: "REA_01",
-    domaine: "Distribution électrique tertiaire",
+    domaine: "Distribution réseau tertiaire",
     titre: "Plateau de bureaux — colonnes techniques et chemins de câbles",
     contexte:
-      "Rénovation d'un plateau de bureaux en open space, sans cloisons porteuses pour distribuer l'énergie et les réseaux jusqu'aux postes de travail.",
+      "Rénovation d'un plateau de bureaux en open space, sans cloisons porteuses pour distribuer les réseaux jusqu'aux postes de travail.",
     intervention:
-      "Pose de chemins de câbles en faux-plafond, installation de colonnes techniques modulaires sol-plafond, distribution courant fort et courant faible, éclairage tertiaire.",
+      "Pose de chemins de câbles en faux-plafond, installation de colonnes techniques modulaires sol-plafond, distribution des prises jusqu'à chaque zone de travail.",
     resultat:
-      "Chaque zone de travail est alimentée par une colonne dédiée, sans saignées ni goulottes murales. La distribution reste accessible et réagencable avec le mobilier.",
+      "Chaque zone de travail est desservie par une colonne dédiée, sans saignées ni goulottes murales. La distribution reste accessible et réagencable avec le mobilier.",
     images: [
       {
         src: "/images/chantiers/plateau-colonnes.jpg",
@@ -30,7 +30,7 @@ export const realisations: Realisation[] = [
       },
       {
         src: "/images/chantiers/colonne-prises.jpg",
-        alt: "Détail d'une colonne technique : prises intégrées avec repérage des circuits",
+        alt: "Détail d'une colonne technique : prises intégrées avec repérage",
       },
     ],
   },
@@ -64,15 +64,15 @@ export const realisations: Realisation[] = [
     domaine: "Aménagement de plateaux",
     titre: "Postes de travail — câblage intégré au mobilier",
     contexte:
-      "Équipement d'un plateau en postes de travail groupés, avec alimentation électrique et réseau ramenées à chaque poste.",
+      "Équipement d'un plateau en postes de travail groupés, avec la connectique réseau ramenée à chaque poste.",
     intervention:
-      "Implantation du mobilier, passage des câbles en colonnes et passe-câbles intégrés, éclairage des zones de travail, coordination avec les lots climatisation.",
+      "Implantation du mobilier, passage des câbles en colonnes et passe-câbles intégrés, coordination avec les lots climatisation.",
     resultat:
-      "Un plateau livré prêt à l'emploi : postes alimentés et connectés, aucun câble apparent au sol.",
+      "Un plateau livré prêt à l'emploi : postes connectés, aucun câble apparent au sol.",
     images: [
       {
         src: "/images/chantiers/postes-travail.jpg",
-        alt: "Postes de travail groupés en cours d'installation avec colonnes d'alimentation intégrées",
+        alt: "Postes de travail groupés en cours d'installation avec colonnes de distribution intégrées",
       },
       {
         src: "/images/chantiers/postes-livraison.jpg",
@@ -80,7 +80,7 @@ export const realisations: Realisation[] = [
       },
       {
         src: "/images/chantiers/plateau-livre.jpg",
-        alt: "Plateau livré : postes de travail, éclairage tertiaire et climatisation en service",
+        alt: "Plateau livré : postes de travail et climatisation en service",
       },
     ],
   },

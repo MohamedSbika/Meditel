@@ -2,10 +2,6 @@ import SectionHeading from "./SectionHeading";
 
 const referentiels = [
   {
-    code: "NF C 15-100",
-    description: "Installations électriques basse tension",
-  },
-  {
     code: "ISO/IEC 11801",
     description: "Câblage structuré des locaux",
   },
@@ -23,12 +19,12 @@ const engagements = [
   {
     titre: "Repérage systématique",
     description:
-      "Chaque circuit, chaque prise et chaque lien réseau est étiqueté et reporté sur plan. L'installation reste exploitable par n'importe quel intervenant après nous.",
+      "Chaque prise et chaque lien réseau est étiqueté et reporté sur plan. L'installation reste exploitable par n'importe quel intervenant après nous.",
   },
   {
     titre: "Tests avant livraison",
     description:
-      "Continuité des liens cuivre, contrôle des protections électriques, essais en charge : la réception se fait sur des mesures, pas sur parole.",
+      "Continuité des liens cuivre et fibre, essais en conditions réelles : la réception se fait sur des mesures, pas sur parole.",
   },
   {
     titre: "Environnements tertiaires",

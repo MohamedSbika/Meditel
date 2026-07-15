@@ -6,7 +6,6 @@ export const contactSchema = z.object({
   email: z.string().email("Email invalide"),
   telephone: z.string().max(30).optional().or(z.literal("")),
   besoin: z.enum([
-    "installation-electrique",
     "cablage-reseau",
     "fibre-optique",
     "videosurveillance",

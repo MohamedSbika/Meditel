@@ -15,9 +15,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MEDITEL — Installations électriques et infrastructures réseau",
+  title: "MEDITEL — Infrastructures réseau et solutions IT",
   description:
-    "Installation électrique, câblage cuivre et fibre optique, vidéosurveillance IP, infrastructure télécom et développement web & mobile à Sousse. De l'étude à la mise en service.",
+    "Câblage cuivre et fibre optique, vidéosurveillance IP, infrastructure télécom et développement web & mobile à Sousse. De l'étude à la mise en service.",
 };
 
 export default function RootLayout({
