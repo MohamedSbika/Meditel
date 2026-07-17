@@ -11,76 +11,60 @@ export type Realisation = {
 export const realisations: Realisation[] = [
   {
     ref: "REA_01",
-    domaine: "Distribution réseau tertiaire",
-    titre: "Plateau de bureaux — colonnes techniques et chemins de câbles",
+    domaine: "Câblage structuré",
+    titre: "Local technique — baie de brassage et câblage cuivre",
     contexte:
-      "Rénovation d'un plateau de bureaux en open space, sans cloisons porteuses pour distribuer les réseaux jusqu'aux postes de travail.",
+      "Création du réseau informatique d'un site tertiaire : tirage des liens cuivre depuis les postes de travail jusqu'au local technique.",
     intervention:
-      "Pose de chemins de câbles en faux-plafond, installation de colonnes techniques modulaires sol-plafond, distribution des prises jusqu'à chaque zone de travail.",
+      "Montage de la baie, tirage et lovage des câbles cuivre, raccordement des panneaux de brassage, habillage des liens, repérage et étiquetage de chaque port.",
     resultat:
-      "Chaque zone de travail est desservie par une colonne dédiée, sans saignées ni goulottes murales. La distribution reste accessible et réagencable avec le mobilier.",
+      "Une baie rangée et documentée : chaque prise du plateau correspond à un port identifié, testé en continuité avant mise en service.",
     images: [
       {
-        src: "/images/chantiers/plateau-colonnes.jpg",
-        alt: "Plateau de bureaux en rénovation : chemins de câbles en faux-plafond et colonnes techniques en cours de pose",
+        src: "/images/chantiers/cablage-rack-chantier.jpg",
+        alt: "Techniciens MEDITEL raccordant les câbles cuivre bleus sur une baie réseau en cours d'installation",
       },
       {
-        src: "/images/chantiers/colonnes-installees.jpg",
-        alt: "Rangée de colonnes techniques modulaires installées sol-plafond sur un plateau de bureaux",
-      },
-      {
-        src: "/images/chantiers/colonne-prises.jpg",
-        alt: "Détail d'une colonne technique : prises intégrées avec repérage",
+        src: "/images/chantiers/baie-panneaux-brassage.jpg",
+        alt: "Baie de brassage terminée : panneaux raccordés, liens habillés et étiquetés, équipements actifs en place",
       },
     ],
   },
   {
     ref: "REA_02",
-    domaine: "Câblage structuré",
-    titre: "Local technique — baie de brassage et câblage cuivre",
+    domaine: "Salle informatique",
+    titre: "Salle serveurs — baie réseau et baie serveurs",
     contexte:
-      "Création d'un local technique pour centraliser le réseau informatique d'un site tertiaire.",
+      "Aménagement d'une salle informatique d'entreprise regroupant la distribution réseau du bâtiment et les serveurs de production.",
     intervention:
-      "Installation d'une baie de brassage, montée de câbles cuivre sur chemin de câbles vertical, raccordement des panneaux de brassage, repérage et étiquetage de chaque lien.",
+      "Installation des baies 42U, brassage des panneaux cuivre, intégration des équipements actifs et des serveurs, reprise et habillage du câblage existant.",
     resultat:
-      "Une baie rangée et documentée : chaque prise du plateau correspond à un port identifié, testé en continuité avant mise en service.",
+      "Une salle structurée : la baie réseau dessert l'ensemble du bâtiment, la baie serveurs héberge la production — chaque lien reste traçable.",
     images: [
       {
-        src: "/images/chantiers/baie-brassage.jpg",
-        alt: "Technicien raccordant les câbles cuivre bleus sur les panneaux de brassage d'une baie réseau",
+        src: "/images/chantiers/salle-serveurs.jpg",
+        alt: "Salle informatique : baie de brassage réseau et baie serveurs installées côte à côte",
       },
       {
-        src: "/images/chantiers/montee-cables.jpg",
-        alt: "Montée de câbles cuivre en chemin de câbles vertical arrivant sur la baie de brassage",
-      },
-      {
-        src: "/images/chantiers/baie-cablage.jpg",
-        alt: "Raccordement du câblage structuré à l'intérieur de la baie de brassage",
+        src: "/images/chantiers/baie-brassage-cisco.jpg",
+        alt: "Détail du brassage : cordons cuivre peignés sur les panneaux, routeur et équipements actifs raccordés",
       },
     ],
   },
   {
     ref: "REA_03",
-    domaine: "Aménagement de plateaux",
-    titre: "Postes de travail — câblage intégré au mobilier",
+    domaine: "Petit tertiaire",
+    titre: "Agence — coffret mural 9U prêt à l'emploi",
     contexte:
-      "Équipement d'un plateau en postes de travail groupés, avec la connectique réseau ramenée à chaque poste.",
+      "Équipement réseau d'une agence de petite surface, sans local technique dédié.",
     intervention:
-      "Implantation du mobilier, passage des câbles en colonnes et passe-câbles intégrés, coordination avec les lots climatisation.",
+      "Pose d'un coffret mural 9U : panneau de brassage, switch, enregistreur de vidéosurveillance, bandeau d'alimentation et point d'accès Wi-Fi, brassage repéré par code couleur.",
     resultat:
-      "Un plateau livré prêt à l'emploi : postes connectés, aucun câble apparent au sol.",
+      "Toute l'infrastructure de l'agence tient dans un coffret compact, alimenté et ventilé, prêt pour la maintenance.",
     images: [
       {
-        src: "/images/chantiers/postes-travail.jpg",
-        alt: "Postes de travail groupés en cours d'installation avec colonnes de distribution intégrées",
-      },
-      {
-        src: "/images/chantiers/postes-livraison.jpg",
-        alt: "Rangées de postes de travail câblés avant livraison du plateau",
-      },
-      {
-        src: "/images/chantiers/plateau-livre.jpg",
-        alt: "Plateau livré : postes de travail et climatisation en service",
+        src: "/images/chantiers/coffret-mural.jpg",
+        alt: "Coffret mural 9U équipé : panneau de brassage, switch D-Link, enregistreur et bandeau d'alimentation",
       },
     ],
   },

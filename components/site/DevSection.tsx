@@ -23,7 +23,7 @@ export default function DevSection() {
     <section id="developpement" className="scroll-mt-16 border-b border-line">
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:px-12 md:py-28">
         <SectionHeading
-          index="03"
+          index="04"
           label="Développement web & mobile"
           title="Le logiciel, dans la continuité de l'infrastructure"
           description="Le même interlocuteur qui câble vos locaux développe les outils qui tournent dessus : sites web, applications mobiles et logiciels métier."

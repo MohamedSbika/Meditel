@@ -7,7 +7,7 @@ export default function Realisations() {
     <section id="realisations" className="scroll-mt-16 border-b border-line bg-surface-low">
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:px-12 md:py-28">
         <SectionHeading
-          index="02"
+          index="03"
           label="Réalisations"
           title="Le travail réel, photographié sur nos chantiers"
           description="Pas de banque d'images : chaque photo ci-dessous a été prise sur une intervention MEDITEL. Contexte, intervention, résultat."

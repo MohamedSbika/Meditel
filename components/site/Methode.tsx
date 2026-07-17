@@ -37,7 +37,7 @@ export default function Methode() {
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:px-12 md:py-28">
         <SectionHeading
           dark
-          index="04"
+          index="05"
           label="Méthode de travail"
           title="Un déroulé identique sur chaque chantier"
           description="Le même processus, du petit local technique au plateau complet. C'est ce qui rend le résultat prévisible."

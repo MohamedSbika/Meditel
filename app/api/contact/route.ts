@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { contactSchema } from "@/lib/validations";
+import { sendContactEmail } from "@/lib/mail";
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -17,10 +18,15 @@ export async function POST(request: Request) {
     );
   }
 
-  // TODO: brancher l'envoi réel (Resend, Nodemailer ou enregistrement en
-  // base) une fois les coordonnées de réception définies. Le futur
-  // dashboard listera ces demandes de devis.
-  console.log("[contact] nouvelle demande de devis:", parsed.data);
+  try {
+    await sendContactEmail(parsed.data);
+  } catch (error) {
+    console.error("[contact] échec de l'envoi de l'email:", error);
+    return NextResponse.json(
+      { error: "L'envoi de l'email a échoué" },
+      { status: 502 }
+    );
+  }
 
   return NextResponse.json({ success: true });
 }

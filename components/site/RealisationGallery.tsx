@@ -44,28 +44,31 @@ export default function RealisationGallery({
   return (
     <>
       <div className="grid h-full grid-cols-2 gap-px bg-line">
-        {images.map((img, i) => (
+        {images.map((img, i) => {
+          const fullWidth = i === 0 || (i === images.length - 1 && images.length % 2 === 0);
+          return (
           <button
             key={img.src}
             type="button"
             onClick={() => setOpenIndex(i)}
             aria-label={`Agrandir : ${img.alt}`}
             className={`group relative cursor-zoom-in overflow-hidden bg-white ${
-              i === 0 ? "col-span-2 aspect-[16/9]" : "aspect-[4/3]"
+              fullWidth ? "col-span-2 aspect-[16/9]" : "aspect-[4/3]"
             }`}
           >
             <Image
               src={img.src}
               alt={img.alt}
               fill
-              sizes={i === 0 ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 50vw, 25vw"}
+              sizes={fullWidth ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 50vw, 25vw"}
               className="object-cover transition-transform duration-300 ease-out group-hover:scale-105"
             />
             <span className="absolute right-0 bottom-0 bg-navy/80 px-2.5 py-1.5 font-mono text-[10px] font-bold tracking-[0.1em] text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100">
               AGRANDIR
             </span>
           </button>
-        ))}
+          );
+        })}
       </div>
 
       {openIndex !== null && (

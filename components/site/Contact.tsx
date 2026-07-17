@@ -1,10 +1,11 @@
 import SectionHeading from "./SectionHeading";
 import ContactForm from "./ContactForm";
+import LocationMap from "./LocationMap";
 
 const coordonnees = [
   { label: "Email", value: "meditelsousse@gmail.com" },
   { label: "Téléphone", value: "+216 21 523 523" },
-  { label: "Adresse", value: "Sousse, Tunisie" },
+  { label: "Adresse", value: "Avenue Léopold Senghor, Immeuble Seltene, 4000 Sousse, Tunisie" },
   { label: "Horaires", value: "Lundi – Vendredi, 8h00 – 17h00" },
 ];
 
@@ -13,13 +14,15 @@ export default function Contact() {
     <section id="contact" className="scroll-mt-16 bg-surface-low">
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:px-12 md:py-28">
         <SectionHeading
-          index="06"
+          index="07"
           label="Contact / Devis"
           title="Décrivez votre besoin, nous chiffrons"
           description="Un plateau à équiper, une baie à reprendre, un local technique à créer : envoyez les éléments dont vous disposez, nous revenons vers vous avec une réponse technique."
         />
 
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
+        <LocationMap />
+
+        <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
           <div className="lg:col-span-2">
             <ContactForm />
           </div>
