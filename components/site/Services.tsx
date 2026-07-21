@@ -1,56 +1,19 @@
 import SectionHeading from "./SectionHeading";
+import type { Dictionary } from "@/lib/i18n/dictionaries";
 
-const services = [
-  {
-    code: "SEC_01_DATA",
-    titre: "Câblage cuivre & fibre optique",
-    description:
-      "Précâblage des plateaux en cuivre et en fibre optique, baies de brassage rangées et étiquetées, raccordement des panneaux, tests de continuité de chaque lien avant mise en service.",
-    points: ["Baies de brassage", "Liens fibre optique", "Tests de liens"],
-  },
-  {
-    code: "SEC_02_TELCO",
-    titre: "Infrastructure télécom",
-    description:
-      "Adduction et distribution télécom des bâtiments : montées de câbles, locaux techniques, raccordement des équipements de communication d'entreprise.",
-    points: ["Montées de câbles", "Locaux techniques", "Équipements de communication"],
-  },
-  {
-    code: "SEC_03_CCTV",
-    titre: "Vidéosurveillance — caméras IP",
-    description:
-      "Étude d'implantation, pose et raccordement de caméras IP intérieures et extérieures, enregistrement centralisé et consultation à distance sécurisée.",
-    points: ["Caméras IP int. / ext.", "Enregistrement NVR", "Consultation à distance"],
-  },
-  {
-    code: "SEC_04_WEB",
-    titre: "Développement web & mobile",
-    description:
-      "Conception et développement de sites web, d'applications mobiles et d'outils métier adaptés au fonctionnement réel de l'entreprise.",
-    points: ["Sites & applications web", "Applications mobiles", "Outils métier"],
-  },
-  {
-    code: "SEC_05_IT",
-    titre: "Solutions IT sur mesure",
-    description:
-      "Intégration logicielle, automatisation des processus et accompagnement technique dans la durée, en continuité de l'infrastructure installée.",
-    points: ["Intégration logicielle", "Automatisation", "Accompagnement technique"],
-  },
-];
-
-export default function Services() {
+export default function Services({ dict }: { dict: Dictionary["services"] }) {
   return (
     <section id="services" className="scroll-mt-16 border-b border-line">
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:px-12 md:py-28">
         <SectionHeading
-          index="01"
-          label="Domaines d'intervention"
-          title="Cinq métiers, une seule chaîne de responsabilité"
-          description="Du câblage du bâtiment jusqu'au poste de travail connecté et aux outils logiciels, MEDITEL couvre l'ensemble de la chaîne — sans sous-traiter les étapes critiques."
+          index={dict.index}
+          label={dict.label}
+          title={dict.title}
+          description={dict.description}
         />
 
         <div className="grid grid-cols-1 gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => (
+          {dict.items.map((service) => (
             <article
               key={service.code}
               className="group flex flex-col bg-white p-6 transition-colors hover:bg-surface-low md:p-8"

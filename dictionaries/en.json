@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "title": "MEDITEL — Network infrastructure and IT solutions",
+    "description": "Copper and fibre optic cabling, IP video surveillance, telecom infrastructure and web & mobile development in Sousse. From survey to commissioning."
+  },
+  "nav": {
+    "services": "Services",
+    "fibre": "Fibre optics",
+    "realisations": "Projects",
+    "expertise": "Expertise",
+    "contact": "Contact",
+    "cta": "Request a quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageLabel": "Language"
+  },
+  "hero": {
+    "imageAlt": "Network patching rack with structured copper cabling",
+    "eyebrow": "Infrastructure Solutions",
+    "title": "Network infrastructure and IT solutions, from survey to commissioning.",
+    "description": "MEDITEL delivers structured copper and fibre optic cabling, patching racks and IP video surveillance for your premises — with every link labelled, continuity tested and a technical handover file delivered at the end of the job.",
+    "ctaPrimary": "Request a quote",
+    "ctaSecondary": "See our projects",
+    "statusLabel": "STATUS:",
+    "statusValue": "SYSTEM_READY",
+    "locLabel": "LOC:",
+    "locValue": "35.8256° N, 10.6412° E"
+  },
+  "services": {
+    "index": "01",
+    "label": "Areas of work",
+    "title": "Five disciplines, a single chain of responsibility",
+    "description": "From building cabling to the connected workstation and the software running on it, MEDITEL covers the entire chain — without subcontracting the critical stages.",
+    "items": [
+      {
+        "code": "SEC_01_DATA",
+        "titre": "Copper & fibre optic cabling",
+        "description": "Copper and fibre pre-cabling of office floors, tidy and labelled patching racks, patch panel termination, continuity testing of every link before commissioning.",
+        "points": ["Patching racks", "Fibre optic links", "Link testing"]
+      },
+      {
+        "code": "SEC_02_TELCO",
+        "titre": "Telecom infrastructure",
+        "description": "Building telecom feed and distribution: cable risers, technical rooms, connection of corporate communication equipment.",
+        "points": ["Cable risers", "Technical rooms", "Communication equipment"]
+      },
+      {
+        "code": "SEC_03_CCTV",
+        "titre": "Video surveillance — IP cameras",
+        "description": "Layout study, installation and connection of indoor and outdoor IP cameras, centralised recording and secure remote viewing.",
+        "points": ["Indoor / outdoor IP cameras", "NVR recording", "Remote viewing"]
+      },
+      {
+        "code": "SEC_04_WEB",
+        "titre": "Web & mobile development",
+        "description": "Design and development of websites, mobile applications and business tools built around how the company actually works.",
+        "points": ["Websites & web apps", "Mobile applications", "Business tools"]
+      },
+      {
+        "code": "SEC_05_IT",
+        "titre": "Tailored IT solutions",
+        "description": "Software integration, process automation and long-term technical support, in continuity with the infrastructure we install.",
+        "points": ["Software integration", "Automation", "Technical support"]
+      }
+    ]
+  },
+  "fibre": {
+    "index": "02",
+    "label": "Fibre optics",
+    "title": "Fibre, spliced and measured on site",
+    "description": "Backbones between technical rooms, inter-building links or very-high-speed distribution: MEDITEL splices, terminates and commissions fibre optics with its own equipment.",
+    "imageAlt": "Fusion splicer working on an optical patch panel above a rack under installation",
+    "caption": "Site photo — fusion splicing on an optical patch panel",
+    "cta": "Get a fibre link quoted",
+    "etapes": [
+      {
+        "code": "FIB_01",
+        "titre": "Fusion splicing",
+        "description": "Splices made with a fusion splicer and protected in a cassette: minimal insertion loss and durable links, including on inter-building backbones."
+      },
+      {
+        "code": "FIB_02",
+        "titre": "Optical patch panels in rack",
+        "description": "Fibres terminated on optical patch panels: spliced pigtails, labelled SC/LC connectors, protected slack — fibre is operated exactly like copper, port by port."
+      },
+      {
+        "code": "FIB_03",
+        "titre": "Measurement and acceptance",
+        "description": "Every link is measured before commissioning (power meter, OTDR on request) and recorded in the acceptance file handed over at the end of the job."
+      }
+    ]
+  },
+  "realisations": {
+    "index": "03",
+    "label": "Projects",
+    "title": "Real work, photographed on our own sites",
+    "description": "No stock imagery: every photo below was taken during a MEDITEL job. Context, work carried out, result.",
+    "labels": {
+      "contexte": "Context",
+      "intervention": "Work carried out",
+      "resultat": "Result"
+    },
+    "gallery": {
+      "zoom": "ENLARGE",
+      "zoomAria": "Enlarge: {alt}",
+      "photo": "photo",
+      "close": "Close ✕",
+      "closeAria": "Close",
+      "prevAria": "Previous photo",
+      "nextAria": "Next photo"
+    },
+    "items": {
+      "REA_01": {
+        "domaine": "Structured cabling",
+        "titre": "Technical room — patching rack and copper cabling",
+        "contexte": "Creation of the network for an office site: copper links pulled from the workstations back to the technical room.",
+        "intervention": "Rack assembly, copper cable pulling and dressing, patch panel termination, cable management, labelling and identification of every port.",
+        "resultat": "A tidy, documented rack: every outlet on the floor maps to an identified port, continuity tested before commissioning.",
+        "alt": [
+          "MEDITEL technicians terminating blue copper cables on a network rack under installation",
+          "Completed patching rack: panels terminated, links dressed and labelled, active equipment in place"
+        ]
+      },
+      "REA_02": {
+        "domaine": "Server room",
+        "titre": "Server room — network rack and server rack",
+        "contexte": "Fit-out of a corporate server room combining the building's network distribution and the production servers.",
+        "intervention": "Installation of 42U racks, copper patch panel wiring, integration of active equipment and servers, rework and dressing of the existing cabling.",
+        "resultat": "A structured room: the network rack serves the whole building, the server rack hosts production — every link stays traceable.",
+        "alt": [
+          "Server room: network patching rack and server rack installed side by side",
+          "Patching detail: copper patch cords combed across the panels, router and active equipment connected"
+        ]
+      },
+      "REA_03": {
+        "domaine": "Small office",
+        "titre": "Branch office — ready-to-use 9U wall cabinet",
+        "contexte": "Network fit-out of a small branch office with no dedicated technical room.",
+        "intervention": "Installation of a 9U wall cabinet: patch panel, switch, video surveillance recorder, power strip and Wi-Fi access point, patching identified by colour code.",
+        "resultat": "The branch's entire infrastructure fits in a compact cabinet, powered and ventilated, ready for maintenance.",
+        "alt": [
+          "Fitted 9U wall cabinet: patch panel, D-Link switch, recorder and power strip"
+        ]
+      }
+    }
+  },
+  "dev": {
+    "index": "04",
+    "label": "Web & mobile development",
+    "title": "Software, in continuity with the infrastructure",
+    "description": "The same team that cables your premises builds the tools that run on them: websites, mobile applications and business software.",
+    "caption": "Illustration — interfaces built to measure",
+    "offres": [
+      {
+        "titre": "Websites & web apps",
+        "description": "Showcase sites, catalogues and business web applications, custom built and hosted according to your constraints."
+      },
+      {
+        "titre": "Mobile applications",
+        "description": "Android and iOS applications connected to your data: activity tracking, field data entry, notifications."
+      },
+      {
+        "titre": "Business tools & integration",
+        "description": "Dashboards, automation of repetitive tasks and interconnection with the infrastructure we install."
+      }
+    ]
+  },
+  "methode": {
+    "index": "05",
+    "label": "Working method",
+    "title": "The same sequence on every site",
+    "description": "The same process, from a small technical room to a complete office floor. That is what makes the result predictable.",
+    "etapes": [
+      {
+        "numero": "01",
+        "code": "SURVEY",
+        "titre": "Technical survey",
+        "description": "On-site measurements, layout drawings and detailed costing before any work starts."
+      },
+      {
+        "numero": "02",
+        "code": "CABLING",
+        "titre": "Physical installation",
+        "description": "Cable trays, trunking, pulling and termination. Systematic labelling of every link."
+      },
+      {
+        "numero": "03",
+        "code": "TESTS",
+        "titre": "Testing & commissioning",
+        "description": "Continuity checks, copper and fibre link testing, acceptance. Nothing is handed over untested."
+      },
+      {
+        "numero": "04",
+        "code": "MAINT.",
+        "titre": "Maintenance",
+        "description": "Technical file delivered at handover, corrective work and evolution of the installation over time."
+      }
+    ]
+  },
+  "confiance": {
+    "index": "06",
+    "label": "Expertise",
+    "title": "Applied standards, not sales arguments",
+    "description": "Our installations follow the standards of the trade and are documented to outlast our involvement.",
+    "referentielsTitle": "Working standards",
+    "referentiels": [
+      { "code": "ISO/IEC 11801", "description": "Structured cabling for premises" },
+      { "code": "TIA/EIA-568", "description": "Commercial telecom cabling standards" },
+      { "code": "DOE", "description": "As-built documentation delivered at handover" }
+    ],
+    "engagements": [
+      {
+        "titre": "Systematic labelling",
+        "description": "Every outlet and every network link is labelled and reported on the drawings. The installation stays workable for whoever comes after us."
+      },
+      {
+        "titre": "Testing before handover",
+        "description": "Continuity of copper and fibre links, tests in real conditions: acceptance is based on measurements, not on our word."
+      },
+      {
+        "titre": "Office environments",
+        "description": "Office floors, open spaces, technical rooms: our jobs take place in occupied or soon-to-be-delivered premises, with all the coordination constraints that implies."
+      }
+    ]
+  },
+  "contact": {
+    "index": "07",
+    "label": "Contact / Quote",
+    "title": "Describe your requirement, we price it",
+    "description": "A floor to equip, a rack to rework, a technical room to create: send us whatever information you have and we will come back with a technical answer.",
+    "coordonneesTitle": "Contact details",
+    "coordonnees": [
+      { "label": "Email", "value": "meditelsousse@gmail.com" },
+      { "label": "Phone", "value": "+216 21 523 523" },
+      { "label": "Address", "value": "Avenue Léopold Senghor, Immeuble Seltene, 4000 Sousse, Tunisia" },
+      { "label": "Opening hours", "value": "Monday – Friday, 8:00 am – 5:00 pm" }
+    ],
+    "visiteTitle": "On-site visit",
+    "visiteText": "For cabling or full distribution projects, an on-site survey always precedes the quotation.",
+    "map": {
+      "locLabel": "LOC:",
+      "address": "Avenue Léopold Senghor, Immeuble Seltene, 4000 Sousse, Tunisia",
+      "itineraire": "Directions ↗",
+      "iframeTitle": "MEDITEL location"
+    }
+  },
+  "form": {
+    "nom": "Name *",
+    "societe": "Company",
+    "email": "Email *",
+    "telephone": "Phone",
+    "besoin": "Type of requirement *",
+    "message": "Message *",
+    "messagePlaceholder": "Describe the site, the floor area, the number of workstations or anything useful for pricing.",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "besoins": {
+      "cablage-reseau": "Network cabling / patching rack",
+      "fibre-optique": "Fibre optics",
+      "videosurveillance": "Video surveillance / IP cameras",
+      "infrastructure-telecom": "Telecom infrastructure",
+      "dev-web-mobile": "Web / mobile development",
+      "solutions-it": "Tailored IT solutions",
+      "autre": "Other request"
+    },
+    "errors": {
+      "nom": "Name required",
+      "email": "Invalid email",
+      "message": "Describe your requirement (10 characters minimum)",
+      "submit": "Sending failed. Please try again or contact us directly by email."
+    },
+    "success": {
+      "title": "Request sent",
+      "text": "Your request has been received. We will come back to you with a first technical answer, usually within one working day."
+    }
+  },
+  "footer": {
+    "tagline": "Copper and fibre optic cabling, IP video surveillance, telecom infrastructure and web & mobile development for office and technical environments.",
+    "contactLine": "+216 21 523 523 · meditelsousse@gmail.com · Sousse, Tunisia",
+    "navTitle": "Navigation",
+    "accessTitle": "Access",
+    "espaceClient": "Client area",
+    "devis": "Request a quote",
+    "mentions": "Legal notice",
+    "rights": "MEDITEL. All rights reserved.",
+    "tags": "NETWORKS · TELECOM · VIDEO SURVEILLANCE · IT"
+  },
+  "dashboard": {
+    "eyebrow": "Client area",
+    "title": "Coming soon",
+    "description": "The MEDITEL back office (quote request tracking, project management) is under construction.",
+    "back": "Back to the site"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "title": "MEDITEL — Infrastructures réseau et solutions IT",
+    "description": "Câblage cuivre et fibre optique, vidéosurveillance IP, infrastructure télécom et développement web & mobile à Sousse. De l'étude à la mise en service."
+  },
+  "nav": {
+    "services": "Services",
+    "fibre": "Fibre optique",
+    "realisations": "Réalisations",
+    "expertise": "Expertise",
+    "contact": "Contact",
+    "cta": "Demander un devis",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "languageLabel": "Langue"
+  },
+  "hero": {
+    "imageAlt": "Baie de brassage réseau avec câblage structuré cuivre",
+    "eyebrow": "Infrastructure Solutions",
+    "title": "Infrastructures réseau et solutions IT, de l'étude à la mise en service.",
+    "description": "MEDITEL réalise le câblage structuré cuivre et fibre optique, les baies de brassage et la vidéosurveillance IP de vos locaux — avec repérage des liens, tests de continuité et dossier technique remis en fin de chantier.",
+    "ctaPrimary": "Demander un devis",
+    "ctaSecondary": "Voir nos chantiers",
+    "statusLabel": "STATUS:",
+    "statusValue": "SYSTEM_READY",
+    "locLabel": "LOC:",
+    "locValue": "35.8256° N, 10.6412° E"
+  },
+  "services": {
+    "index": "01",
+    "label": "Domaines d'intervention",
+    "title": "Cinq métiers, une seule chaîne de responsabilité",
+    "description": "Du câblage du bâtiment jusqu'au poste de travail connecté et aux outils logiciels, MEDITEL couvre l'ensemble de la chaîne — sans sous-traiter les étapes critiques.",
+    "items": [
+      {
+        "code": "SEC_01_DATA",
+        "titre": "Câblage cuivre & fibre optique",
+        "description": "Précâblage des plateaux en cuivre et en fibre optique, baies de brassage rangées et étiquetées, raccordement des panneaux, tests de continuité de chaque lien avant mise en service.",
+        "points": ["Baies de brassage", "Liens fibre optique", "Tests de liens"]
+      },
+      {
+        "code": "SEC_02_TELCO",
+        "titre": "Infrastructure télécom",
+        "description": "Adduction et distribution télécom des bâtiments : montées de câbles, locaux techniques, raccordement des équipements de communication d'entreprise.",
+        "points": ["Montées de câbles", "Locaux techniques", "Équipements de communication"]
+      },
+      {
+        "code": "SEC_03_CCTV",
+        "titre": "Vidéosurveillance — caméras IP",
+        "description": "Étude d'implantation, pose et raccordement de caméras IP intérieures et extérieures, enregistrement centralisé et consultation à distance sécurisée.",
+        "points": ["Caméras IP int. / ext.", "Enregistrement NVR", "Consultation à distance"]
+      },
+      {
+        "code": "SEC_04_WEB",
+        "titre": "Développement web & mobile",
+        "description": "Conception et développement de sites web, d'applications mobiles et d'outils métier adaptés au fonctionnement réel de l'entreprise.",
+        "points": ["Sites & applications web", "Applications mobiles", "Outils métier"]
+      },
+      {
+        "code": "SEC_05_IT",
+        "titre": "Solutions IT sur mesure",
+        "description": "Intégration logicielle, automatisation des processus et accompagnement technique dans la durée, en continuité de l'infrastructure installée.",
+        "points": ["Intégration logicielle", "Automatisation", "Accompagnement technique"]
+      }
+    ]
+  },
+  "fibre": {
+    "index": "02",
+    "label": "Fibre optique",
+    "title": "La fibre, soudée et mesurée sur site",
+    "description": "Rocades entre locaux techniques, liens inter-bâtiments ou desserte très haut débit : MEDITEL soude, raccorde et recette la fibre optique avec son propre matériel.",
+    "imageAlt": "Soudeuse à fusion optique en cours d'épissure sur un tiroir optique, au-dessus d'une baie en installation",
+    "caption": "Photo chantier — soudure par fusion sur tiroir optique",
+    "cta": "Chiffrer un lien fibre",
+    "etapes": [
+      {
+        "code": "FIB_01",
+        "titre": "Soudure par fusion",
+        "description": "Épissures réalisées à la soudeuse à fusion, protégées en cassette : pertes d'insertion minimales et liens durables, y compris sur les rocades entre bâtiments."
+      },
+      {
+        "code": "FIB_02",
+        "titre": "Tiroirs optiques en baie",
+        "description": "Raccordement des fibres sur tiroirs optiques : pigtails soudés, connecteurs SC/LC repérés, lovage protégé — la fibre s'exploite comme le cuivre, port par port."
+      },
+      {
+        "code": "FIB_03",
+        "titre": "Mesures et recette",
+        "description": "Chaque lien est mesuré avant mise en service (photométrie, réflectométrie sur demande) et consigné dans le dossier de recette remis en fin de chantier."
+      }
+    ]
+  },
+  "realisations": {
+    "index": "03",
+    "label": "Réalisations",
+    "title": "Le travail réel, photographié sur nos chantiers",
+    "description": "Pas de banque d'images : chaque photo ci-dessous a été prise sur une intervention MEDITEL. Contexte, intervention, résultat.",
+    "labels": {
+      "contexte": "Contexte",
+      "intervention": "Intervention",
+      "resultat": "Résultat"
+    },
+    "gallery": {
+      "zoom": "AGRANDIR",
+      "zoomAria": "Agrandir : {alt}",
+      "photo": "photo",
+      "close": "Fermer ✕",
+      "closeAria": "Fermer",
+      "prevAria": "Photo précédente",
+      "nextAria": "Photo suivante"
+    },
+    "items": {
+      "REA_01": {
+        "domaine": "Câblage structuré",
+        "titre": "Local technique — baie de brassage et câblage cuivre",
+        "contexte": "Création du réseau informatique d'un site tertiaire : tirage des liens cuivre depuis les postes de travail jusqu'au local technique.",
+        "intervention": "Montage de la baie, tirage et lovage des câbles cuivre, raccordement des panneaux de brassage, habillage des liens, repérage et étiquetage de chaque port.",
+        "resultat": "Une baie rangée et documentée : chaque prise du plateau correspond à un port identifié, testé en continuité avant mise en service.",
+        "alt": [
+          "Techniciens MEDITEL raccordant les câbles cuivre bleus sur une baie réseau en cours d'installation",
+          "Baie de brassage terminée : panneaux raccordés, liens habillés et étiquetés, équipements actifs en place"
+        ]
+      },
+      "REA_02": {
+        "domaine": "Salle informatique",
+        "titre": "Salle serveurs — baie réseau et baie serveurs",
+        "contexte": "Aménagement d'une salle informatique d'entreprise regroupant la distribution réseau du bâtiment et les serveurs de production.",
+        "intervention": "Installation des baies 42U, brassage des panneaux cuivre, intégration des équipements actifs et des serveurs, reprise et habillage du câblage existant.",
+        "resultat": "Une salle structurée : la baie réseau dessert l'ensemble du bâtiment, la baie serveurs héberge la production — chaque lien reste traçable.",
+        "alt": [
+          "Salle informatique : baie de brassage réseau et baie serveurs installées côte à côte",
+          "Détail du brassage : cordons cuivre peignés sur les panneaux, routeur et équipements actifs raccordés"
+        ]
+      },
+      "REA_03": {
+        "domaine": "Petit tertiaire",
+        "titre": "Agence — coffret mural 9U prêt à l'emploi",
+        "contexte": "Équipement réseau d'une agence de petite surface, sans local technique dédié.",
+        "intervention": "Pose d'un coffret mural 9U : panneau de brassage, switch, enregistreur de vidéosurveillance, bandeau d'alimentation et point d'accès Wi-Fi, brassage repéré par code couleur.",
+        "resultat": "Toute l'infrastructure de l'agence tient dans un coffret compact, alimenté et ventilé, prêt pour la maintenance.",
+        "alt": [
+          "Coffret mural 9U équipé : panneau de brassage, switch D-Link, enregistreur et bandeau d'alimentation"
+        ]
+      }
+    }
+  },
+  "dev": {
+    "index": "04",
+    "label": "Développement web & mobile",
+    "title": "Le logiciel, dans la continuité de l'infrastructure",
+    "description": "Le même interlocuteur qui câble vos locaux développe les outils qui tournent dessus : sites web, applications mobiles et logiciels métier.",
+    "caption": "Illustration — interfaces développées sur mesure",
+    "offres": [
+      {
+        "titre": "Sites & applications web",
+        "description": "Sites vitrines, catalogues et applications web métier, développés sur mesure et hébergés selon vos contraintes."
+      },
+      {
+        "titre": "Applications mobiles",
+        "description": "Applications Android et iOS connectées à vos données : suivi d'activité, saisie terrain, notifications."
+      },
+      {
+        "titre": "Outils métier & intégration",
+        "description": "Tableaux de bord, automatisation des tâches répétitives et interconnexion avec l'infrastructure que nous installons."
+      }
+    ]
+  },
+  "methode": {
+    "index": "05",
+    "label": "Méthode de travail",
+    "title": "Un déroulé identique sur chaque chantier",
+    "description": "Le même processus, du petit local technique au plateau complet. C'est ce qui rend le résultat prévisible.",
+    "etapes": [
+      {
+        "numero": "01",
+        "code": "ÉTUDE",
+        "titre": "Étude technique",
+        "description": "Relevés sur site, plans d'implantation et chiffrage détaillé avant toute intervention."
+      },
+      {
+        "numero": "02",
+        "code": "CÂBLAGE",
+        "titre": "Installation physique",
+        "description": "Chemins de câbles, goulottage, tirage et raccordement. Repérage systématique de chaque lien."
+      },
+      {
+        "numero": "03",
+        "code": "TESTS",
+        "titre": "Tests & mise en service",
+        "description": "Vérification de continuité, tests des liens cuivre et fibre, recette. Rien n'est livré sans avoir été testé."
+      },
+      {
+        "numero": "04",
+        "code": "MAINT.",
+        "titre": "Maintenance",
+        "description": "Dossier technique remis à la livraison, interventions correctives et évolutions de l'installation dans le temps."
+      }
+    ]
+  },
+  "confiance": {
+    "index": "06",
+    "label": "Expertise",
+    "title": "Référentiels appliqués, pas arguments commerciaux",
+    "description": "Nos installations suivent les normes du métier et sont documentées pour durer au-delà de notre intervention.",
+    "referentielsTitle": "Référentiels de travail",
+    "referentiels": [
+      { "code": "ISO/IEC 11801", "description": "Câblage structuré des locaux" },
+      { "code": "TIA/EIA-568", "description": "Normes de câblage télécom commercial" },
+      { "code": "DOE", "description": "Dossier des ouvrages exécutés remis à la livraison" }
+    ],
+    "engagements": [
+      {
+        "titre": "Repérage systématique",
+        "description": "Chaque prise et chaque lien réseau est étiqueté et reporté sur plan. L'installation reste exploitable par n'importe quel intervenant après nous."
+      },
+      {
+        "titre": "Tests avant livraison",
+        "description": "Continuité des liens cuivre et fibre, essais en conditions réelles : la réception se fait sur des mesures, pas sur parole."
+      },
+      {
+        "titre": "Environnements tertiaires",
+        "description": "Plateaux de bureaux, open spaces, locaux techniques : nos chantiers se déroulent dans des locaux exploités ou en cours de livraison, avec les contraintes de coordination que cela impose."
+      }
+    ]
+  },
+  "contact": {
+    "index": "07",
+    "label": "Contact / Devis",
+    "title": "Décrivez votre besoin, nous chiffrons",
+    "description": "Un plateau à équiper, une baie à reprendre, un local technique à créer : envoyez les éléments dont vous disposez, nous revenons vers vous avec une réponse technique.",
+    "coordonneesTitle": "Coordonnées",
+    "coordonnees": [
+      { "label": "Email", "value": "meditelsousse@gmail.com" },
+      { "label": "Téléphone", "value": "+216 21 523 523" },
+      { "label": "Adresse", "value": "Avenue Léopold Senghor, Immeuble Seltene, 4000 Sousse, Tunisie" },
+      { "label": "Horaires", "value": "Lundi – Vendredi, 8h00 – 17h00" }
+    ],
+    "visiteTitle": "Visite sur site",
+    "visiteText": "Pour les chantiers de câblage ou de distribution complète, un relevé sur place précède systématiquement le chiffrage.",
+    "map": {
+      "locLabel": "LOC:",
+      "address": "Avenue Léopold Senghor, Immeuble Seltene, 4000 Sousse, Tunisie",
+      "itineraire": "Itinéraire ↗",
+      "iframeTitle": "Localisation MEDITEL"
+    }
+  },
+  "form": {
+    "nom": "Nom *",
+    "societe": "Société",
+    "email": "Email *",
+    "telephone": "Téléphone",
+    "besoin": "Type de besoin *",
+    "message": "Message *",
+    "messagePlaceholder": "Décrivez le site, la surface, le nombre de postes ou tout élément utile au chiffrage.",
+    "submit": "Envoyer la demande",
+    "sending": "Envoi en cours…",
+    "besoins": {
+      "cablage-reseau": "Câblage réseau / baie de brassage",
+      "fibre-optique": "Fibre optique",
+      "videosurveillance": "Vidéosurveillance / caméras IP",
+      "infrastructure-telecom": "Infrastructure télécom",
+      "dev-web-mobile": "Développement web / mobile",
+      "solutions-it": "Solutions IT sur mesure",
+      "autre": "Autre demande"
+    },
+    "errors": {
+      "nom": "Nom requis",
+      "email": "Email invalide",
+      "message": "Décrivez votre besoin (10 caractères minimum)",
+      "submit": "L'envoi a échoué. Réessayez ou contactez-nous directement par email."
+    },
+    "success": {
+      "title": "Demande envoyée",
+      "text": "Votre demande a bien été transmise. Nous revenons vers vous avec une première réponse technique, généralement sous un jour ouvré."
+    }
+  },
+  "footer": {
+    "tagline": "Câblage cuivre et fibre optique, vidéosurveillance IP, infrastructure télécom et développement web & mobile pour les environnements tertiaires et techniques.",
+    "contactLine": "+216 21 523 523 · meditelsousse@gmail.com · Sousse, Tunisie",
+    "navTitle": "Navigation",
+    "accessTitle": "Accès",
+    "espaceClient": "Espace client",
+    "devis": "Demander un devis",
+    "mentions": "Mentions légales",
+    "rights": "MEDITEL. Tous droits réservés.",
+    "tags": "RÉSEAUX · TÉLÉCOM · VIDÉOSURVEILLANCE · IT"
+  },
+  "dashboard": {
+    "eyebrow": "Espace client",
+    "title": "Bientôt disponible",
+    "description": "Le back-office MEDITEL (suivi des demandes de devis, gestion des réalisations) est en préparation.",
+    "back": "Retour au site"
+  }
+}

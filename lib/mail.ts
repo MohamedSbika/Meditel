@@ -1,5 +1,14 @@
 import nodemailer from "nodemailer";
 import type { ContactInput } from "./validations";
+import { defaultLocale, type Locale } from "./i18n/config";
+
+// L'email interne reste en français : seule la langue du visiteur est reportée,
+// pour que la réponse commerciale soit rédigée dans la bonne langue.
+const langLabels: Record<Locale, string> = {
+  fr: "Français",
+  en: "Anglais",
+  ar: "Arabe",
+};
 
 const besoinLabels: Record<ContactInput["besoin"], string> = {
   "cablage-reseau": "Câblage réseau / baie de brassage",
@@ -44,6 +53,7 @@ export async function sendContactEmail(data: ContactInput) {
     ["Email", data.email],
     ["Téléphone", data.telephone || "—"],
     ["Type de besoin", besoinLabels[data.besoin]],
+    ["Langue du visiteur", langLabels[data.lang ?? defaultLocale]],
   ];
 
   const html = `

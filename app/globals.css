@@ -17,6 +17,7 @@
 
   --font-sans: var(--font-plex), "IBM Plex Sans", system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+  --font-arabic: var(--font-plex-arabic), "IBM Plex Sans Arabic", system-ui, sans-serif;
 }
 
 body {
@@ -28,6 +29,19 @@ body {
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Arabe : IBM Plex Sans et JetBrains Mono n'ont pas de glyphes arabes.
+   On bascule tout le texte sur IBM Plex Sans Arabic — y compris les
+   surtitres en font-mono — et on annule l'interlettrage, qui casse
+   la ligature naturelle de l'écriture arabe. */
+html[lang="ar"] body,
+html[lang="ar"] .font-mono {
+  font-family: var(--font-arabic);
+}
+
+html[lang="ar"] [class*="tracking-"] {
+  letter-spacing: normal;
 }
 
 /* Dot-grid motif derived from the MEDITEL logo — used as a low-opacity

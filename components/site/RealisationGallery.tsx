@@ -2,17 +2,20 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
+import type { Dictionary } from "@/lib/i18n/dictionaries";
 
 type GalleryImage = { src: string; alt: string };
 
 type RealisationGalleryProps = {
   images: GalleryImage[];
   refCode: string;
+  dict: Dictionary["realisations"]["gallery"];
 };
 
 export default function RealisationGallery({
   images,
   refCode,
+  dict,
 }: RealisationGalleryProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
@@ -29,9 +32,11 @@ export default function RealisationGallery({
   useEffect(() => {
     if (openIndex === null) return;
     function onKeyDown(event: KeyboardEvent) {
+      // En arabe la lecture est inversée : flèche gauche = photo suivante.
+      const rtl = document.documentElement.dir === "rtl";
       if (event.key === "Escape") close();
-      if (event.key === "ArrowLeft") prev();
-      if (event.key === "ArrowRight") next();
+      if (event.key === "ArrowLeft") (rtl ? next : prev)();
+      if (event.key === "ArrowRight") (rtl ? prev : next)();
     }
     document.addEventListener("keydown", onKeyDown);
     document.body.style.overflow = "hidden";
@@ -51,7 +56,7 @@ export default function RealisationGallery({
             key={img.src}
             type="button"
             onClick={() => setOpenIndex(i)}
-            aria-label={`Agrandir : ${img.alt}`}
+            aria-label={dict.zoomAria.replace("{alt}", img.alt)}
             className={`group relative cursor-zoom-in overflow-hidden bg-white ${
               fullWidth ? "col-span-2 aspect-[16/9]" : "aspect-[4/3]"
             }`}
@@ -63,8 +68,8 @@ export default function RealisationGallery({
               sizes={fullWidth ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 50vw, 25vw"}
               className="object-cover transition-transform duration-300 ease-out group-hover:scale-105"
             />
-            <span className="absolute right-0 bottom-0 bg-navy/80 px-2.5 py-1.5 font-mono text-[10px] font-bold tracking-[0.1em] text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-              AGRANDIR
+            <span className="absolute end-0 bottom-0 bg-navy/80 px-2.5 py-1.5 font-mono text-[10px] font-bold tracking-[0.1em] text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              {dict.zoom}
             </span>
           </button>
           );
@@ -81,15 +86,15 @@ export default function RealisationGallery({
         >
           <div className="mx-auto flex w-full max-w-6xl items-center justify-between pb-4">
             <p className="font-mono text-[11px] font-bold tracking-[0.15em] text-white/70 uppercase">
-              {refCode} · photo {openIndex + 1} / {images.length}
+              {refCode} · {dict.photo} {openIndex + 1} / {images.length}
             </p>
             <button
               type="button"
               onClick={close}
-              aria-label="Fermer"
+              aria-label={dict.closeAria}
               className="border border-white/40 px-4 py-2 font-mono text-[12px] font-bold text-white transition-colors hover:border-white hover:bg-white/10"
             >
-              Fermer ✕
+              {dict.close}
             </button>
           </div>
 
@@ -108,16 +113,16 @@ export default function RealisationGallery({
             <button
               type="button"
               onClick={prev}
-              aria-label="Photo précédente"
-              className="absolute top-1/2 left-2 -translate-y-1/2 border border-white/40 bg-navy/70 px-3.5 py-2.5 font-mono text-lg font-bold text-white transition-colors hover:bg-navy"
+              aria-label={dict.prevAria}
+              className="absolute top-1/2 start-2 -translate-y-1/2 border border-white/40 bg-navy/70 px-3.5 py-2.5 font-mono text-lg font-bold text-white transition-colors hover:bg-navy"
             >
               ‹
             </button>
             <button
               type="button"
               onClick={next}
-              aria-label="Photo suivante"
-              className="absolute top-1/2 right-2 -translate-y-1/2 border border-white/40 bg-navy/70 px-3.5 py-2.5 font-mono text-lg font-bold text-white transition-colors hover:bg-navy"
+              aria-label={dict.nextAria}
+              className="absolute top-1/2 end-2 -translate-y-1/2 border border-white/40 bg-navy/70 px-3.5 py-2.5 font-mono text-lg font-bold text-white transition-colors hover:bg-navy"
             >
               ›
             </button>

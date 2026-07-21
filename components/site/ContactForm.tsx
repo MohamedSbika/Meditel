@@ -1,19 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { contactSchema } from "@/lib/validations";
+import { besoinValues, createContactSchema } from "@/lib/validations";
+import type { Locale } from "@/lib/i18n/config";
+import type { Dictionary } from "@/lib/i18n/dictionaries";
 
 type Status = "idle" | "sending" | "success" | "error";
-
-const besoins = [
-  { value: "cablage-reseau", label: "Câblage réseau / baie de brassage" },
-  { value: "fibre-optique", label: "Fibre optique" },
-  { value: "videosurveillance", label: "Vidéosurveillance / caméras IP" },
-  { value: "infrastructure-telecom", label: "Infrastructure télécom" },
-  { value: "dev-web-mobile", label: "Développement web / mobile" },
-  { value: "solutions-it", label: "Solutions IT sur mesure" },
-  { value: "autre", label: "Autre demande" },
-];
 
 const inputClass =
   "w-full border border-line-strong bg-white px-4 py-3 text-sm text-ink placeholder:text-ink-muted/60 focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/15";
@@ -21,16 +13,22 @@ const inputClass =
 const labelClass =
   "mb-1.5 block font-mono text-[11px] font-bold tracking-[0.12em] text-ink-muted uppercase";
 
-export default function ContactForm() {
+export default function ContactForm({
+  dict,
+  lang,
+}: {
+  dict: Dictionary["form"];
+  lang: Locale;
+}) {
   const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
-    const data = Object.fromEntries(new FormData(form).entries());
+    const data = { ...Object.fromEntries(new FormData(form).entries()), lang };
 
-    const parsed = contactSchema.safeParse(data);
+    const parsed = createContactSchema(dict.errors).safeParse(data);
     if (!parsed.success) {
       const fieldErrors: Record<string, string> = {};
       for (const issue of parsed.error.issues) {
@@ -61,13 +59,12 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="border border-line border-l-4 border-l-navy bg-white p-8">
+      <div className="border border-line border-s-4 border-s-navy bg-white p-8">
         <p className="font-mono text-[11px] font-bold tracking-[0.15em] text-navy uppercase">
-          Demande envoyée
+          {dict.success.title}
         </p>
         <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-          Votre demande a bien été transmise. Nous revenons vers vous avec une
-          première réponse technique, généralement sous un jour ouvré.
+          {dict.success.text}
         </p>
       </div>
     );
@@ -78,54 +75,73 @@ export default function ContactForm() {
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="nom" className={labelClass}>
-            Nom *
+            {dict.nom}
           </label>
           <input id="nom" name="nom" type="text" required className={inputClass} />
           {errors.nom && <p className="mt-1.5 text-xs text-accent-dark">{errors.nom}</p>}
         </div>
         <div>
           <label htmlFor="societe" className={labelClass}>
-            Société
+            {dict.societe}
           </label>
           <input id="societe" name="societe" type="text" className={inputClass} />
         </div>
         <div>
           <label htmlFor="email" className={labelClass}>
-            Email *
+            {dict.email}
           </label>
-          <input id="email" name="email" type="email" required className={inputClass} />
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            dir="ltr"
+            className={inputClass}
+          />
           {errors.email && (
             <p className="mt-1.5 text-xs text-accent-dark">{errors.email}</p>
           )}
         </div>
         <div>
           <label htmlFor="telephone" className={labelClass}>
-            Téléphone
+            {dict.telephone}
           </label>
-          <input id="telephone" name="telephone" type="tel" className={inputClass} />
+          <input
+            id="telephone"
+            name="telephone"
+            type="tel"
+            dir="ltr"
+            className={inputClass}
+          />
         </div>
         <div className="sm:col-span-2">
           <label htmlFor="besoin" className={labelClass}>
-            Type de besoin *
+            {dict.besoin}
           </label>
-          <select id="besoin" name="besoin" required className={inputClass} defaultValue="cablage-reseau">
-            {besoins.map((b) => (
-              <option key={b.value} value={b.value}>
-                {b.label}
+          <select
+            id="besoin"
+            name="besoin"
+            required
+            className={inputClass}
+            defaultValue="cablage-reseau"
+          >
+            {besoinValues.map((value) => (
+              <option key={value} value={value}>
+                {dict.besoins[value]}
               </option>
             ))}
           </select>
         </div>
         <div className="sm:col-span-2">
           <label htmlFor="message" className={labelClass}>
-            Message *
+            {dict.message}
           </label>
           <textarea
             id="message"
             name="message"
             rows={5}
             required
-            placeholder="Décrivez le site, la surface, le nombre de postes ou tout élément utile au chiffrage."
+            placeholder={dict.messagePlaceholder}
             className={inputClass}
           />
           {errors.message && (
@@ -136,7 +152,7 @@ export default function ContactForm() {
 
       {status === "error" && (
         <p className="mt-5 border border-accent-dark/30 bg-accent/5 px-4 py-3 text-sm text-accent-dark">
-          L&apos;envoi a échoué. Réessayez ou contactez-nous directement par email.
+          {dict.errors.submit}
         </p>
       )}
 
@@ -145,7 +161,7 @@ export default function ContactForm() {
         disabled={status === "sending"}
         className="mt-6 border border-navy bg-navy px-8 py-3.5 font-mono text-[13px] font-bold tracking-wide text-white transition-colors hover:bg-navy-800 disabled:opacity-60"
       >
-        {status === "sending" ? "Envoi en cours…" : "Envoyer la demande"}
+        {status === "sending" ? dict.sending : dict.submit}
       </button>
     </form>
   );

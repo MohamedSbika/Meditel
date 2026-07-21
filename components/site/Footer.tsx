@@ -1,7 +1,24 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Locale } from "@/lib/i18n/config";
+import type { Dictionary } from "@/lib/i18n/dictionaries";
 
-export default function Footer() {
+export default function Footer({
+  lang,
+  dict,
+  nav,
+}: {
+  lang: Locale;
+  dict: Dictionary["footer"];
+  nav: Dictionary["nav"];
+}) {
+  const navLinks: [string, string][] = [
+    ["#services", nav.services],
+    ["#realisations", nav.realisations],
+    ["#expertise", nav.expertise],
+    ["#contact", nav.contact],
+  ];
+
   return (
     <footer className="bg-navy">
       <div className="dot-grid-light h-10 border-b border-white/10" aria-hidden />
@@ -19,26 +36,22 @@ export default function Footer() {
               />
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/60">
-              Câblage cuivre et fibre optique, vidéosurveillance IP,
-              infrastructure télécom et développement web & mobile pour les
-              environnements tertiaires et techniques.
+              {dict.tagline}
             </p>
-            <p className="mt-4 font-mono text-[12px] font-medium tracking-[0.05em] text-white/55">
-              +216 21 523 523 · meditelsousse@gmail.com · Sousse, Tunisie
+            <p
+              dir="auto"
+              className="mt-4 font-mono text-[12px] font-medium tracking-[0.05em] text-white/55"
+            >
+              {dict.contactLine}
             </p>
           </div>
 
           <nav>
             <p className="mb-4 font-mono text-[11px] font-bold tracking-[0.15em] text-white/35 uppercase">
-              Navigation
+              {dict.navTitle}
             </p>
             <ul className="space-y-2.5">
-              {[
-                ["#services", "Services"],
-                ["#realisations", "Réalisations"],
-                ["#expertise", "Expertise"],
-                ["#contact", "Contact"],
-              ].map(([href, label]) => (
+              {navLinks.map(([href, label]) => (
                 <li key={href}>
                   <a
                     href={href}
@@ -53,15 +66,15 @@ export default function Footer() {
 
           <nav>
             <p className="mb-4 font-mono text-[11px] font-bold tracking-[0.15em] text-white/35 uppercase">
-              Accès
+              {dict.accessTitle}
             </p>
             <ul className="space-y-2.5">
               <li>
                 <Link
-                  href="/dashboard"
+                  href={`/${lang}/dashboard`}
                   className="text-sm text-white/65 transition-colors hover:text-white"
                 >
-                  Espace client
+                  {dict.espaceClient}
                 </Link>
               </li>
               <li>
@@ -69,11 +82,11 @@ export default function Footer() {
                   href="#contact"
                   className="text-sm text-white/65 transition-colors hover:text-white"
                 >
-                  Demander un devis
+                  {dict.devis}
                 </a>
               </li>
               <li>
-                <span className="text-sm text-white/40">Mentions légales</span>
+                <span className="text-sm text-white/40">{dict.mentions}</span>
               </li>
             </ul>
           </nav>
@@ -81,10 +94,10 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-[11px] font-medium tracking-[0.08em] text-white/40">
-            © {new Date().getFullYear()} MEDITEL. Tous droits réservés.
+            © {new Date().getFullYear()} {dict.rights}
           </p>
           <p className="font-mono text-[11px] font-medium tracking-[0.08em] text-white/25">
-            RÉSEAUX · TÉLÉCOM · VIDÉOSURVEILLANCE · IT
+            {dict.tags}
           </p>
         </div>
       </div>
