@@ -55,6 +55,18 @@ html[lang="ar"] [class*="tracking-"] {
   background-size: 18px 18px;
 }
 
+/* Remplissage du segment actif du carrousel pendant sa temporisation.
+   Animé en largeur (et non en transform) pour partir du bord logique
+   de départ : à gauche en français, à droite en arabe. */
+@keyframes carousel-progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
 .dot-grid-light {
   background-image: radial-gradient(
     circle,

@@ -31,36 +31,70 @@
     "label": "Areas of work",
     "title": "Five disciplines, a single chain of responsibility",
     "description": "From building cabling to the connected workstation and the software running on it, MEDITEL covers the entire chain — without subcontracting the critical stages.",
+    "carousel": {
+      "regionAria": "Areas of work carousel",
+      "prevAria": "Previous area",
+      "nextAria": "Next area",
+      "goToAria": "Go to area {n}",
+      "playAria": "Resume automatic rotation",
+      "pauseAria": "Pause automatic rotation",
+      "specsLabel": "Key specs"
+    },
     "items": [
       {
         "code": "SEC_01_DATA",
         "titre": "Copper & fibre optic cabling",
         "description": "Copper and fibre pre-cabling of office floors, tidy and labelled patching racks, patch panel termination, continuity testing of every link before commissioning.",
-        "points": ["Patching racks", "Fibre optic links", "Link testing"]
+        "points": [
+          "Patching racks",
+          "Fibre optic links",
+          "Link testing"
+        ],
+        "imageAlt": "Patch panel in a rack: numbered RJ45 ports and labelled copper patch cords"
       },
       {
         "code": "SEC_02_TELCO",
         "titre": "Telecom infrastructure",
         "description": "Building telecom feed and distribution: cable risers, technical rooms, connection of corporate communication equipment.",
-        "points": ["Cable risers", "Technical rooms", "Communication equipment"]
+        "points": [
+          "Cable risers",
+          "Technical rooms",
+          "Communication equipment"
+        ],
+        "imageAlt": "Telecom racks lined up in a technical room, fibre and copper patch cords connected"
       },
       {
         "code": "SEC_03_CCTV",
         "titre": "Video surveillance — IP cameras",
         "description": "Layout study, installation and connection of indoor and outdoor IP cameras, centralised recording and secure remote viewing.",
-        "points": ["Indoor / outdoor IP cameras", "NVR recording", "Remote viewing"]
+        "points": [
+          "Indoor / outdoor IP cameras",
+          "NVR recording",
+          "Remote viewing"
+        ],
+        "imageAlt": "Video surveillance cameras lined up on a facade"
       },
       {
         "code": "SEC_04_WEB",
         "titre": "Web & mobile development",
         "description": "Design and development of websites, mobile applications and business tools built around how the company actually works.",
-        "points": ["Websites & web apps", "Mobile applications", "Business tools"]
+        "points": [
+          "Websites & web apps",
+          "Mobile applications",
+          "Business tools"
+        ],
+        "imageAlt": "Development workstation: source code of a web application on screen"
       },
       {
         "code": "SEC_05_IT",
         "titre": "Tailored IT solutions",
         "description": "Software integration, process automation and long-term technical support, in continuity with the infrastructure we install.",
-        "points": ["Software integration", "Automation", "Technical support"]
+        "points": [
+          "Software integration",
+          "Automation",
+          "Technical support"
+        ],
+        "imageAlt": "Business dashboard displayed on a workstation"
       }
     ]
   },
@@ -149,19 +183,25 @@
     "label": "Web & mobile development",
     "title": "Software, in continuity with the infrastructure",
     "description": "The same team that cables your premises builds the tools that run on them: websites, mobile applications and business software.",
-    "caption": "Illustration — interfaces built to measure",
+    "tablistAria": "Choose a type of development",
     "offres": [
       {
         "titre": "Websites & web apps",
-        "description": "Showcase sites, catalogues and business web applications, custom built and hosted according to your constraints."
+        "description": "Showcase sites, catalogues and business web applications, custom built and hosted according to your constraints.",
+        "alt": "Laptop on a desk displaying the source code of a website under development",
+        "caption": "Front-end and back-end development, responsive build, deployment and hosting."
       },
       {
         "titre": "Mobile applications",
-        "description": "Android and iOS applications connected to your data: activity tracking, field data entry, notifications."
+        "description": "Android and iOS applications connected to your data: activity tracking, field data entry, notifications.",
+        "alt": "Mobile application open on a smartphone held in hand, showing its indicators and charts",
+        "caption": "Android and iOS application connected to your data, usable in the field."
       },
       {
         "titre": "Business tools & integration",
-        "description": "Dashboards, automation of repetitive tasks and interconnection with the infrastructure we install."
+        "description": "Dashboards, automation of repetitive tasks and interconnection with the infrastructure we install.",
+        "alt": "Business dashboard displayed on a laptop: numeric indicators, curves and charts",
+        "caption": "Business dashboard: consolidated indicators and real-time activity tracking."
       }
     ]
   },
@@ -204,9 +244,18 @@
     "description": "Our installations follow the standards of the trade and are documented to outlast our involvement.",
     "referentielsTitle": "Working standards",
     "referentiels": [
-      { "code": "ISO/IEC 11801", "description": "Structured cabling for premises" },
-      { "code": "TIA/EIA-568", "description": "Commercial telecom cabling standards" },
-      { "code": "DOE", "description": "As-built documentation delivered at handover" }
+      {
+        "code": "ISO/IEC 11801",
+        "description": "Structured cabling for premises"
+      },
+      {
+        "code": "TIA/EIA-568",
+        "description": "Commercial telecom cabling standards"
+      },
+      {
+        "code": "DOE",
+        "description": "As-built documentation delivered at handover"
+      }
     ],
     "engagements": [
       {
@@ -230,10 +279,22 @@
     "description": "A floor to equip, a rack to rework, a technical room to create: send us whatever information you have and we will come back with a technical answer.",
     "coordonneesTitle": "Contact details",
     "coordonnees": [
-      { "label": "Email", "value": "meditelsousse@gmail.com" },
-      { "label": "Phone", "value": "+216 21 523 523" },
-      { "label": "Address", "value": "Avenue Léopold Senghor, Immeuble Seltene, 4000 Sousse, Tunisia" },
-      { "label": "Opening hours", "value": "Monday – Friday, 8:00 am – 5:00 pm" }
+      {
+        "label": "Email",
+        "value": "meditelsousse@gmail.com"
+      },
+      {
+        "label": "Phone",
+        "value": "+216 21 523 523"
+      },
+      {
+        "label": "Address",
+        "value": "Avenue Léopold Senghor, Immeuble Seltene, 4000 Sousse, Tunisia"
+      },
+      {
+        "label": "Opening hours",
+        "value": "Monday – Friday, 8:00 am – 5:00 pm"
+      }
     ],
     "visiteTitle": "On-site visit",
     "visiteText": "For cabling or full distribution projects, an on-site survey always precedes the quotation.",

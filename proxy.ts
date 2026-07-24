@@ -8,31 +8,14 @@ import {
   type Locale,
 } from "@/lib/i18n/config";
 
-
+/**
+ * Le site s'ouvre toujours en français, quelle que soit la langue du navigateur.
+ * Seul un choix explicite de l'utilisateur (sélecteur de langue → cookie)
+ * peut changer cette langue.
+ */
 function resolveLocale(request: NextRequest): Locale {
   const cookieLocale = request.cookies.get(LOCALE_COOKIE)?.value;
   if (cookieLocale && isLocale(cookieLocale)) return cookieLocale;
-
-  const header = request.headers.get("accept-language");
-  if (!header) return defaultLocale;
-
-  const preferred = header
-    .split(",")
-    .map((part) => {
-      const [tag, ...params] = part.trim().split(";");
-      const q = params
-        .map((p) => p.trim())
-        .find((p) => p.startsWith("q="))
-        ?.slice(2);
-      return { tag: tag.toLowerCase(), q: q ? Number.parseFloat(q) : 1 };
-    })
-    .filter((entry) => entry.tag && !Number.isNaN(entry.q))
-    .sort((a, b) => b.q - a.q);
-
-  for (const { tag } of preferred) {
-    const base = tag.split("-")[0];
-    if (isLocale(base)) return base;
-  }
 
   return defaultLocale;
 }
